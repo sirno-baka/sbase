@@ -1,5 +1,6 @@
 /* See LICENSE file for copyright and license details. */
 #include <sys/stat.h>
+extern int lstat(const char *, struct stat *);
 #include <sys/types.h>
 #ifndef major
 #include <sys/sysmacros.h>
